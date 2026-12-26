@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NENGA 2027 | 1月1日の挨拶を、世界の誰かと残そう。</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans/Serif JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans JP"', 'sans-serif'],
+            serif: ['"Noto Serif JP"', 'serif'],
+          },
+          colors: {
+            washi: '#FAF8F5',
+            vermilion: '#C83E2B',
+            gold: '#C5A059',
+            indigo: '#1E2D45',
+            ink: '#222222',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #222222;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Custom subtle pattern for washi feel */
+    .washi-bg {
+      background-color: #FAF8F5;
+      background-image: radial-gradient(#e6e0d5 0.75px, transparent 0.75px);
+      background-size: 20px 20px;
+    }
+    /* Preset backgrounds */
+    .bg-preset-red-gold {
+      background: linear-gradient(145deg, #B33022 0%, #8E1E14 60%, #6B140C 100%);
+      position: relative;
+    }
+    .bg-preset-snow-indigo {
+      background: linear-gradient(160deg, #1E2D45 0%, #2C4161 55%, #162235 100%);
+    }
+    .bg-preset-white-gold {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F4EC 100%);
+      border: 1px solid #E5DCCB;
+    }
+    .bg-preset-sunrise {
+      background: linear-gradient(180deg, #F6A07A 0%, #E76F51 45%, #F4D06F 100%);
+    }
+    /* Card shadow */
+    .postcard-shadow {
+      box-shadow: 0 12px 30px -10px rgba(30, 45, 69, 0.18), 0 4px 10px -4px rgba(0, 0, 0, 0.08);
+    }
+    /* Hide scrollbar cleanly */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="washi-bg min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-washi/90 backdrop-blur-md border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <button onclick="navigate('home')" class="flex items-center gap-2.5 group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-vermilion text-white flex items-center justify-center font-serif font-bold text-lg shadow-sm group-hover:scale-105 transition-transform">
+          賀
+        </div>
+        <div class="text-left leading-tight">
+          <div class="font-bold text-base tracking-wide text-ink">NENGA <span class="text-vermilion">2027</span></div>
+          <div class="text-[10px] text-stone-500 font-medium tracking-wider uppercase" data-i18n="brand_sub">World New Year Sheet</div>
+        </div>
+      </button>
+
+      <!-- Navigation & Language Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button onclick="navigate('sheet')" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium text-stone-700 hover:bg-stone-200/60 transition">
+          <svg class="w-4 h-4 text-vermilion" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+          <span data-i18n="nav_sheet">年賀状シート</span>
+        </button>
+
+        <button onclick="toggleLang()" id="langBtn" class="px-3 py-1.5 rounded-full border border-stone-300 bg-white text-xs font-bold text-stone-700 hover:border-vermilion hover:text-vermilion transition shadow-sm">
+          EN / JP
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 py-6 sm:py-10 pb-24 sm:pb-12">
+
+    <!-- ===================================== -->
+    <!-- 1. HOME SCREEN                        -->
+    <!-- ===================================== -->
+    <section id="view-home" class="space-y-12">
+      <!-- Hero Section -->
+      <div class="text-center max-w-2xl mx-auto pt-4 sm:pt-8 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold tracking-wide">
+          <span>🎍</span>
+          <span data-i18n="hero_badge">登録不要・無料で世界と交換</span>
+        </div>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ink leading-tight tracking-tight" data-i18n="hero_title">
+          1月1日の挨拶を、<br class="sm:hidden">世界の誰かと残そう。
+        </h1>
+        <p class="text-sm sm:text-base text-stone-600 leading-relaxed" data-i18n="hero_desc">
+          カメラロールの写真や和モダンな背景に、挨拶の文字をワンタップで貼り付け。自分だけの年賀状を作って送り合い、いつでも見返せる「年賀状シート」に保存できます。
+        </p>
+
+        <!-- Main Actions -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+          <button onclick="startCreate()" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-vermilion text-white font-bold text-base shadow-lg shadow-red-900/20 hover:bg-red-700 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+            <span data-i18n="btn_create">年賀状をつくる</span>
+          </button>
+          <button onclick="navigate('sheet')" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-ink font-bold text-base border border-stone-200 shadow-sm hover:border-gold hover:bg-amber-50/30 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+            <span data-i18n="btn_view_sheet">自分の年賀状シートを見る</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sample Public Gallery -->
+      <div class="space-y-5">
+        <div class="flex items-center justify-between border-b border-stone-200 pb-3">
+          <h2 class="font-serif text-lg sm:text-xl font-bold text-ink flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-vermilion"></span>
+            <span data-i18n="home_gallery_title">みんなの年賀状（サンプル）</span>
+          </h2>
+          <span class="text-xs text-stone-500" data-i18n="home_gallery_hint">タップしてシートに保存できます</span>
+        </div>
+        <div id="home-sample-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- 2. CREATE SCREEN                      -->
+    <!-- ===================================== -->
+    <section id="view-create" class="hidden space-y-6">
+      <div class="flex items-center justify-between">
+        <button onclick="navigate('home')" class="inline-flex items-center gap-1.5 text-sm font-medium text-stone-600 hover:text-ink transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+          <span data-i18n="btn_back">もどる</span>
+        </button>
+        <h2 class="font-serif text-xl font-bold text-ink" data-i18n="create_title">年賀状をつくる</h2>
+        <div class="w-16"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Live Preview (Sticky on desktop) -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24 flex flex-col items-center space-y-3">
+          <div class="text-xs font-semibold text-stone-500 tracking-wider uppercase" data-i18n="preview_label">リアルタイムプレビュー (2:3)</div>
+          <div id="create-preview-wrapper" class="w-full max-w-[320px] sm:max-w-[340px]">
+            <!-- Live Card Rendered Here -->
+          </div>
+          <p class="text-[11px] text-stone-500 text-center" data-i18n="preview_hint">写真は自動で軽量圧縮され、端末に安全に保存されます。</p>
+        </div>
+
+        <!-- Right: Intuitive Controls -->
+        <div class="lg:col-span-7 space-y-6 bg-white rounded-3xl p-5 sm:p-7 border border-stone-200/80 shadow-sm">
+
+          <!-- Step 1: Background or Photo -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-bold text-ink flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-vermilion text-white text-xs flex items-center justify-center">1</span>
+              <span data-i18n="step1_title">背景デザイン または 自分の写真</span>
+            </h3>
+
+            <!-- Photo Upload Button -->
+            <div class="flex flex-wrap items-center gap-3">
+              <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-stone-900 text-white text-sm font-medium hover:bg-stone-800 active:scale-[0.98] transition shadow-sm">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                <span data-i18n="btn_upload_photo">カメラロールから写真を選ぶ</span>
+                <input type="file" id="photoInput" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
+              </label>
+              <button id="clearPhotoBtn" onclick="clearPhoto()" class="hidden px-3 py-2 rounded-xl border border-stone-300 text-xs font-medium text-stone-600 hover:bg-stone-100 transition" data-i18n="btn_clear_photo">
+                写真を外す
+              </button>
+            </div>
+
+            <!-- Preset Designs -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
+              <button type="button" onclick="selectPreset('red-gold')" data-preset="red-gold" class="preset-btn rounded-xl p-2 border-2 border-vermilion bg-stone-50 text-left transition">
+                <div class="h-10 rounded-lg bg-preset-red-gold mb-1.5"></div>
+                <div class="text-[11px] font-bold text-stone-700" data-i18n="preset_red_gold">和モダン赤金</div>
+              </button>
+              <button type="button" onclick="selectPreset('snow-indigo')" data-preset="snow-indigo" class="preset-btn rounded-xl p-2 border-2 border-transparent bg-stone-50 text-left transition hover:border-stone-300">
+                <div class="h-10 rounded-lg bg-preset-snow-indigo mb-1.5"></div>
+                <div class="text-[11px] font-bold text-stone-700" data-i18n="preset_snow_indigo">雪と藍</div>
+              </button>
+              <button type="button" onclick="selectPreset('white-gold')" data-preset="white-gold" class="preset-btn rounded-xl p-2 border-2 border-transparent bg-stone-50 text-left transition hover:border-stone-300">
+                <div class="h-10 rounded-lg bg-preset-white-gold mb-1.5"></div>
+                <div class="text-[11px] font-bold text-stone-700" data-i18n="preset_white_gold">白 × 金</div>
+              </button>
+              <button type="button" onclick="selectPreset('sunrise')" data-preset="sunrise" class="preset-btn rounded-xl p-2 border-2 border-transparent bg-stone-50 text-left transition hover:border-stone-300">
+                <div class="h-10 rounded-lg bg-preset-sunrise mb-1.5"></div>
+                <div class="text-[11px] font-bold text-stone-700" data-i18n="preset_sunrise">初日の出</div>
+              </button>
+            </div>
+          </div>
+
+          <hr class="border-stone-100">
+
+          <!-- Step 2: Greeting Text Templates -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-bold text-ink flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-vermilion text-white text-xs flex items-center justify-center">2</span>
+              <span data-i18n="step2_title">テンプレートの挨拶文字を選ぶ</span>
+            </h3>
+
+            <div class="flex flex-wrap gap-2" id="greeting-chips">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Position, Color, Size Controls -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 bg-stone-50 p-3.5 rounded-2xl border border-stone-100">
+              <div>
+                <label class="block text-[11px] font-bold text-stone-500 mb-1.5" data-i18n="label_pos">位置</label>
+                <div class="grid grid-cols-3 gap-1">
+                  <button type="button" onclick="setTextPos('top')" data-pos="top" class="pos-btn py-1.5 text-xs rounded-lg border bg-white font-medium">上</button>
+                  <button type="button" onclick="setTextPos('center')" data-pos="center" class="pos-btn py-1.5 text-xs rounded-lg border bg-stone-900 text-white font-medium">中</button>
+                  <button type="button" onclick="setTextPos('bottom')" data-pos="bottom" class="pos-btn py-1.5 text-xs rounded-lg border bg-white font-medium">下</button>
+                </div>
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-stone-500 mb-1.5" data-i18n="label_color">文字色</label>
+                <div class="flex items-center gap-2 pt-0.5">
+                  <button type="button" onclick="setTextColor('#FFFFFF')" data-color="#FFFFFF" class="color-btn w-7 h-7 rounded-full border-2 border-stone-400 bg-white shadow-sm ring-2 ring-vermilion" title="白"></button>
+                  <button type="button" onclick="setTextColor('#222222')" data-color="#222222" class="color-btn w-7 h-7 rounded-full border border-stone-300 bg-stone-900 shadow-sm" title="黒"></button>
+                  <button type="button" onclick="setTextColor('#E5C158')" data-color="#E5C158" class="color-btn w-7 h-7 rounded-full border border-amber-300 bg-[#E5C158] shadow-sm" title="金"></button>
+                  <button type="button" onclick="setTextColor('#C83E2B')" data-color="#C83E2B" class="color-btn w-7 h-7 rounded-full border border-red-300 bg-[#C83E2B] shadow-sm" title="赤"></button>
+                </div>
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-stone-500 mb-1.5" data-i18n="label_size">サイズ</label>
+                <div class="grid grid-cols-3 gap-1">
+                  <button type="button" onclick="setTextSize('sm')" data-size="sm" class="size-btn py-1.5 text-xs rounded-lg border bg-white font-medium">小</button>
+                  <button type="button" onclick="setTextSize('md')" data-size="md" class="size-btn py-1.5 text-xs rounded-lg border bg-stone-900 text-white font-medium">中</button>
+                  <button type="button" onclick="setTextSize('lg')" data-size="lg" class="size-btn py-1.5 text-xs rounded-lg border bg-white font-medium">大</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="border-stone-100">
+
+          <!-- Step 3: Sender Info & Message -->
+          <div class="space-y-3">
+            <h3 class="text-sm font-bold text-ink flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-vermilion text-white text-xs flex items-center justify-center">3</span>
+              <span data-i18n="step3_title">自分の言葉・差出人情報</span>
+            </h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-stone-600 mb-1" data-i18n="label_sender">差出人名（ニックネーム）</label>
+                <input type="text" id="inputSender" maxlength="30" placeholder="例: Kenta" oninput="updateDraft()" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-vermilion focus:ring-1 focus:ring-vermilion">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-stone-600 mb-1" data-i18n="label_country">国・地域</label>
+                <input type="text" id="inputCountry" list="country-list" maxlength="30" placeholder="Japan" oninput="updateDraft()" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-vermilion focus:ring-1 focus:ring-vermilion">
+                <datalist id="country-list">
+                  <option value="Japan">
+                  <option value="France">
+                  <option value="Vietnam">
+                  <option value="China">
+                  <option value="South Korea">
+                  <option value="USA">
+                  <option value="UK">
+                  <option value="Germany">
+                  <option value="Brazil">
+                </datalist>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <label class="block text-xs font-bold text-stone-600" data-i18n="label_message">自由メッセージ</label>
+                <span id="msgCount" class="text-[11px] text-stone-400">0 / 140</span>
+              </div>
+              <textarea id="inputMessage" rows="3" maxlength="140" placeholder="2027年も素晴らしい一年になりますように！" oninput="updateDraft()" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-vermilion focus:ring-1 focus:ring-vermilion resize-none"></textarea>
+            </div>
+          </div>
+
+          <!-- Action Button -->
+          <div class="pt-2">
+            <button onclick="saveAndFinishCard()" class="w-full py-4 rounded-2xl bg-vermilion text-white font-bold text-base shadow-lg shadow-red-900/20 hover:bg-red-700 active:scale-[0.98] transition flex items-center justify-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <span data-i18n="btn_finish">完成して保存＆共有する</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- 3. CARD VIEW / RECEIVE SCREEN         -->
+    <!-- ===================================== -->
+    <section id="view-card" class="hidden space-y-6">
+      <div class="flex items-center justify-between">
+        <button onclick="goBackFromCard()" class="inline-flex items-center gap-1.5 text-sm font-medium text-stone-600 hover:text-ink transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+          <span data-i18n="btn_back">もどる</span>
+        </button>
+        <span id="card-view-badge" class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">2027年賀状</span>
+        <div class="w-16"></div>
+      </div>
+
+      <div class="flex flex-col items-center space-y-6">
+        <!-- Big Card Display -->
+        <div id="view-card-container" class="w-full max-w-[360px]">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Photo share notice (shown if card has custom photo) -->
+        <div id="photo-share-notice" class="hidden max-w-md w-full bg-amber-50 border border-amber-200 text-amber-900 rounded-2xl p-3.5 text-xs leading-relaxed">
+          <span class="font-bold">💡 </span>
+          <span data-i18n="photo_share_hint">写真付きの年賀状はデータが大きいため、URLリンクはテキスト版として生成されます。写真ごと送る場合は「画像で保存（PNG）」してLINEやSNSで送ってください。</span>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="w-full max-w-md grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button id="saveToReceivedBtn" onclick="saveCurrentToReceived()" class="sm:col-span-2 py-3.5 rounded-2xl bg-vermilion text-white font-bold text-sm shadow-md hover:bg-red-700 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
+            <span data-i18n="btn_save_received">自分の年賀状シートに保存する</span>
+          </button>
+
+          <button onclick="downloadCurrentCardPNG()" class="py-3 rounded-2xl bg-stone-900 text-white font-bold text-sm hover:bg-stone-800 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            <span data-i18n="btn_download_png">画像で保存 (PNG)</span>
+          </button>
+
+          <button onclick="copyCurrentCardLink()" class="py-3 rounded-2xl bg-white border border-stone-300 text-ink font-bold text-sm hover:bg-stone-50 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+            <span data-i18n="btn_copy_link">リンクをコピー</span>
+          </button>
+
+          <button onclick="replyToCurrentCard()" class="sm:col-span-2 py-3 rounded-2xl bg-amber-50 border border-gold/60 text-amber-950 font-bold text-sm hover:bg-amber-100/70 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a8 8 0 018 8v2M3 10l6 6m-6-6l6-6"></path></svg>
+            <span data-i18n="btn_reply">お返事を書く</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- 4. MY NENGA SHEET (COLLECTION)        -->
+    <!-- ===================================== -->
+    <section id="view-sheet" class="hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="font-serif text-2xl font-bold text-ink" data-i18n="sheet_title">自分の年賀状シート</h2>
+          <p class="text-xs text-stone-500 mt-0.5" data-i18n="sheet_sub">このブラウザに保存されたコレクション帳です</p>
+        </div>
+        <button onclick="startCreate()" class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-vermilion text-white text-sm font-bold shadow-sm hover:bg-red-700 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+          <span data-i18n="btn_create_new">新しくつくる</span>
+        </button>
+      </div>
+
+      <!-- Tabs -->
+      <div class="flex gap-2 border-b border-stone-200 pb-0">
+        <button onclick="switchSheetTab('received')" id="tab-received" class="px-5 py-3 text-sm font-bold border-b-2 border-vermilion text-vermilion transition flex items-center gap-2">
+          <span data-i18n="tab_received">もらったカード</span>
+          <span id="count-received" class="px-2 py-0.5 rounded-full bg-red-100 text-vermilion text-[11px]">0</span>
+        </button>
+        <button onclick="switchSheetTab('sent')" id="tab-sent" class="px-5 py-3 text-sm font-bold border-b-2 border-transparent text-stone-500 hover:text-ink transition flex items-center gap-2">
+          <span data-i18n="tab_sent">おくったカード</span>
+          <span id="count-sent" class="px-2 py-0.5 rounded-full bg-stone-200 text-stone-600 text-[11px]">0</span>
+        </button>
+      </div>
+
+      <!-- Grid -->
+      <div id="sheet-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="sheet-empty" class="hidden text-center py-16 bg-white rounded-3xl border border-dashed border-stone-300 space-y-3">
+        <div class="text-4xl">🎍</div>
+        <p class="text-sm font-medium text-stone-600" data-i18n="sheet_empty">まだカードがありません。</p>
+        <button onclick="startCreate()" class="px-5 py-2.5 rounded-xl bg-stone-900 text-white text-xs font-bold hover:bg-stone-800 transition" data-i18n="btn_create">
+          年賀状をつくる
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-stone-200 px-6 py-2.5 flex justify-around items-center shadow-lg">
+    <button onclick="navigate('home')" class="flex flex-col items-center gap-1 text-stone-600 hover:text-vermilion">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+      <span class="text-[10px] font-bold" data-i18n="nav_home">ホーム</span>
+    </button>
+    <button onclick="startCreate()" class="flex flex-col items-center gap-1 -mt-5">
+      <div class="w-12 h-12 rounded-2xl bg-vermilion text-white flex items-center justify-center shadow-lg shadow-red-900/30">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+      </div>
+      <span class="text-[10px] font-bold text-vermilion" data-i18n="nav_create">つくる</span>
+    </button>
+    <button onclick="navigate('sheet')" class="flex flex-col items-center gap-1 text-stone-600 hover:text-vermilion">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+      <span class="text-[10px] font-bold" data-i18n="nav_sheet_short">シート</span>
+    </button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-20 sm:bottom-8 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+    <div id="toast-inner" class="px-5 py-3 rounded-2xl bg-stone-900 text-white text-sm font-medium shadow-xl flex items-center gap-2 whitespace-nowrap">
+      <span id="toast-msg"></span>
+    </div>
+  </div>
+
+  <!-- Custom Delete Confirmation Modal (No alert/confirm) -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 space-y-5 shadow-2xl">
+      <h3 class="font-bold text-lg text-ink" data-i18n="modal_delete_title">このカードを削除しますか？</h3>
+      <p class="text-sm text-stone-600" data-i18n="modal_delete_desc">年賀状シートから削除されます。この操作は元に戻せません。</p>
+      <div class="flex gap-3">
+        <button onclick="closeConfirmModal()" class="flex-1 py-2.5 rounded-xl border border-stone-300 text-sm font-bold text-stone-700 hover:bg-stone-50 transition" data-i18n="btn_cancel">キャンセル</button>
+        <button onclick="executeDelete()" class="flex-1 py-2.5 rounded-xl bg-red-600 text-white text-sm font-bold hover:bg-red-700 transition" data-i18n="btn_delete">削除する</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================
+    // I18N Dictionary (JP / EN)
+    // =========================================
+    const I18N = {
+      ja: {
+        brand_sub: 'World New Year Sheet',
+        nav_home: 'ホーム',
+        nav_create: 'つくる',
+        nav_sheet: '年賀状シート',
+        nav_sheet_short: 'シート',
+        hero_badge: '登録不要・無料で世界と交換',
+        hero_title: '1月1日の挨拶を、<br class="sm:hidden">世界の誰かと残そう。',
+        hero_desc: 'カメラロールの写真や和モダンな背景に、挨拶の文字をワンタップで貼り付け。自分だけの年賀状を作って送り合い、いつでも見返せる「年賀状シート」に保存できます。',
+        btn_create: '年賀状をつくる',
+        btn_create_new: '新しくつくる',
+        btn_view_sheet: '自分の年賀状シートを見る',
+        home_gallery_title: 'みんなの年賀状（サンプル）',
+        home_gallery_hint: 'タップしてシートに保存できます',
+        btn_back: 'もどる',
+        create_title: '年賀状をつくる',
+        preview_label: 'リアルタイムプレビュー (2:3)',
+        preview_hint: '写真は自動で軽量圧縮され、端末に安全に保存されます。',
+        step1_title: '背景デザイン または 自分の写真',
+        btn_upload_photo: 'カメラロールから写真を選ぶ',
+        btn_clear_photo: '写真を外す',
+        preset_red_gold: '和モダン赤金',
+        preset_snow_indigo: '雪と藍',
+        preset_white_gold: '白 × 金',
+        preset_sunrise: '初日の出',
+        step2_title: 'テンプレートの挨拶文字を選ぶ',
+        label_pos: '位置',
+        label_color: '文字色',
+        label_size: 'サイズ',
+        step3_title: '自分の言葉・差出人情報',
+        label_sender: '差出人名（ニックネーム）',
+        label_country: '国・地域',
+        label_message: '自由メッセージ',
+        btn_finish: '完成して保存＆共有する',
+        photo_share_hint: '写真付きの年賀状はデータが大きいため、URLリンクはテキスト版として生成されます。写真ごと送る場合は「画像で保存（PNG）」してLINEやSNSで送ってください。',
+        btn_save_received: '自分の年賀状シートに保存する',
+        btn_download_png: '画像で保存 (PNG)',
+        btn_copy_link: 'リンクをコピー',
+        btn_reply: 'お返事を書く',
+        sheet_title: '自分の年賀状シート',
+        sheet_sub: 'このブラウザに保存されたコレクション帳です',
+        tab_received: 'もらったカード',
+        tab_sent: 'おくったカード',
+        sheet_empty: 'まだカードがありません。',
+        modal_delete_title: 'このカードを削除しますか？',
+        modal_delete_desc: '年賀状シートから削除されます。この操作は元に戻せません。',
+        btn_cancel: 'キャンセル',
+        btn_delete: '削除する',
+        toast_saved_sent: '年賀状シート（おくったカード）に保存しました！',
+        toast_saved_received: 'もらったカードに保存しました！',
+        toast_copied: '共有リンクをコピーしました！',
+        toast_downloaded: 'PNG画像を保存しました！',
+        toast_deleted: 'カードを削除しました。',
+        toast_storage_full: '保存容量の上限に達しました。古いカードを削除してください。',
+        greeting_none: 'なし'
+      },
+      en: {
+        brand_sub: 'World New Year Sheet',
+        nav_home: 'Home',
+        nav_create: 'Create',
+        nav_sheet: 'My Sheet',
+        nav_sheet_short: 'Sheet',
+        hero_badge: 'No signup • Free to share globally',
+        hero_title: 'Share & Keep<br class="sm:hidden"> New Year 2027 Cards.',
+        hero_desc: 'Pick a photo from your camera roll or a Japanese modern design, add a greeting with one tap, and collect cards from around the world in your personal Nenga Sheet.',
+        btn_create: 'Create a Card',
+        btn_create_new: 'Create New',
+        btn_view_sheet: 'Open My Nenga Sheet',
+        home_gallery_title: 'Global Samples',
+        home_gallery_hint: 'Tap any card to view & save',
+        btn_back: 'Back',
+        create_title: 'Create New Year Card',
+        preview_label: 'Live Preview (2:3)',
+        preview_hint: 'Photos are auto-compressed and safely stored in your browser.',
+        step1_title: 'Background Design or Your Photo',
+        btn_upload_photo: 'Upload from Camera Roll',
+        btn_clear_photo: 'Remove Photo',
+        preset_red_gold: 'Red & Gold',
+        preset_snow_indigo: 'Snow Indigo',
+        preset_white_gold: 'White & Gold',
+        preset_sunrise: 'First Sunrise',
+        step2_title: 'Choose Greeting Text',
+        label_pos: 'Position',
+        label_color: 'Color',
+        label_size: 'Size',
+        step3_title: 'Your Message & Info',
+        label_sender: 'Sender Name',
+        label_country: 'Country / Region',
+        label_message: 'Message',
+        btn_finish: 'Save & Share Card',
+        photo_share_hint: 'Because custom photos are large, the share link contains the text version. To share with your photo, use "Save Image (PNG)" and send via messaging apps.',
+        btn_save_received: 'Save to My Nenga Sheet',
+        btn_download_png: 'Save Image (PNG)',
+        btn_copy_link: 'Copy Share Link',
+        btn_reply: 'Write a Reply',
+        sheet_title: 'My Nenga Sheet',
+        sheet_sub: 'Your personal collection saved in this browser',
+        tab_received: 'Received',
+        tab_sent: 'Sent',
+        sheet_empty: 'No cards saved yet.',
+        modal_delete_title: 'Delete this card?',
+        modal_delete_desc: 'This will remove the card from your sheet and cannot be undone.',
+        btn_cancel: 'Cancel',
+        btn_delete: 'Delete',
+        toast_saved_sent: 'Saved to your Sent cards!',
+        toast_saved_received: 'Saved to your Received cards!',
+        toast_copied: 'Share link copied!',
+        toast_downloaded: 'PNG image downloaded!',
+        toast_deleted: 'Card deleted.',
+        toast_storage_full: 'Storage limit reached. Please delete older cards.',
+        greeting_none: 'None'
+      }
+    };
+
+    const GREETING_TEMPLATES = [
+      { id: 'hny', text: 'Happy New Year 2027' },
+      { id: 'jp1', text: '今年もよろしくお願いします' },
+      { id: 'jp2', text: '明けましておめでとうございます' },
+      { id: 'en2', text: 'Wishing you a joyful year!' },
+      { id: 'fr',  text: 'Bonne Année 2027!' },
+      { id: 'cn',  text: '新年快乐！' },
+      { id: 'none', text: '' }
+    ];
+
+    const SAMPLE_CARDS = [
+      {
+        id: 'sample_jp_1',
+        preset: 'red-gold',
+        photoDataUrl: null,
+        greetingText: '明けましておめでとうございます',
+        textPos: 'center',
+        textColor: '#E5C158',
+        textSize: 'md',
+        senderName: 'Haruka',
+        country: 'Japan',
+        message: '2027年が皆さまにとって笑顔あふれる素敵な一年になりますように！',
+        createdAt: '2027-01-01'
+      },
+      {
+        id: 'sample_fr_1',
+        preset: 'snow-indigo',
+        photoDataUrl: null,
+        greetingText: 'Bonne Année 2027!',
+        textPos: 'center',
+        textColor: '#FFFFFF',
+        textSize: 'lg',
+        senderName: 'Lucas',
+        country: 'France',
+        message: 'Sending warm wishes from Paris! Hoping to visit Japan again this year.',
+        createdAt: '2027-01-01'
+      },
+      {
+        id: 'sample_vn_1',
+        preset: 'sunrise',
+        photoDataUrl: null,
+        greetingText: 'Happy New Year 2027',
+        textPos: 'top',
+        textColor: '#FFFFFF',
+        textSize: 'md',
+        senderName: 'Minh',
+        country: 'Vietnam',
+        message: 'Wishing everyone peace, good health, and happiness in 2027!',
+        createdAt: '2027-01-01'
+      }
+    ];
+
+    const STORAGE_KEY_RECEIVED = 'nenga2027_received';
+    const STORAGE_KEY_SENT = 'nenga2027_sent';
+
+    // App State
+    let lang = 'ja';
+    let currentView = 'home';
+    let previousView = 'home';
+    let currentSheetTab = 'received';
+    let currentViewingCard = null;
+    let pendingDelete = null; // { tab, id }
+
+    let draftCard = {
+      preset: 'red-gold',
+      photoDataUrl: null,
+      greetingText: 'Happy New Year 2027',
+      textPos: 'center',
+      textColor: '#FFFFFF',
+      textSize: 'md',
+      senderName: '',
+      country: 'Japan',
+      message: ''
+    };
+
+    // =========================================
+    // Initialization
+    // =========================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initStorage();
+      renderGreetingChips();
+      renderHomeSamples();
+      applyI18n();
+      updateDraftControlsUI();
+      renderCreatePreview();
+
+      // Check URL parameter ?card=...
+      const params = new URLSearchParams(window.location.search);
+      const encodedCard = params.get('card');
+      if (encodedCard) {
+        try {
+          const jsonStr = decodeURIComponent(escape(atob(encodedCard)));
+          const parsed = JSON.parse(jsonStr);
+          if (parsed && parsed.senderName !== undefined) {
+            openCardView(parsed, 'home');
+            return;
+          }
+        } catch (err) {
+          console.warn('Invalid card URL parameter', err);
+        }
+      }
+    });
+
+    function initStorage() {
+      if (!localStorage.getItem(STORAGE_KEY_RECEIVED)) {
+        try {
+          localStorage.setItem(STORAGE_KEY_RECEIVED, JSON.stringify([SAMPLE_CARDS[0], SAMPLE_CARDS[1]]));
+        } catch (e) {}
+      }
+      if (!localStorage.getItem(STORAGE_KEY_SENT)) {
+        try {
+          localStorage.setItem(STORAGE_KEY_SENT, JSON.stringify([]));
+        } catch (e) {}
+      }
+    }
+
+    function getList(type) {
+      const key = type === 'received' ? STORAGE_KEY_RECEIVED : STORAGE_KEY_SENT;
+      try {
+        return JSON.parse(localStorage.getItem(key) || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveList(type, list) {
+      const key = type === 'received' ? STORAGE_KEY_RECEIVED : STORAGE_KEY_SENT;
+      try {
+        localStorage.setItem(key, JSON.stringify(list));
+        return true;
+      } catch (e) {
+        showToast(I18N[lang].toast_storage_full, 'error');
+        return false;
+      }
+    }
+
+    // =========================================
+    // Navigation & I18N
+    // =========================================
+    function navigate(view) {
+      previousView = currentView;
+      currentView = view;
+      ['home', 'create', 'card', 'sheet'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle('hidden', v !== view);
+      });
+      if (view === 'sheet') {
+        renderSheet();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goBackFromCard() {
+      navigate(previousView === 'card' ? 'home' : previousView);
+    }
+
+    function toggleLang() {
+      lang = lang === 'ja' ? 'en' : 'ja';
+      applyI18n();
+      renderGreetingChips();
+      renderSheet();
+    }
+
+    function applyI18n() {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[lang][key]) {
+          el.innerHTML = I18N[lang][key];
+        }
+      });
+    }
+
+    function showToast(msg, type = 'info') {
+      const toast = document.getElementById('toast');
+      const inner = document.getElementById('toast-inner');
+      const msgEl = document.getElementById('toast-msg');
+      msgEl.textContent = msg;
+      inner.className = `px-5 py-3 rounded-2xl text-white text-sm font-medium shadow-xl flex items-center gap-2 whitespace-nowrap ${
+        type === 'error' ? 'bg-red-600' : 'bg-stone-900'
+      }`;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2800);
+    }
+
+    // =========================================
+    // Card Rendering Helper (HTML Preview)
+    // =========================================
+    function getPresetClass(preset) {
+      const map = {
+        'red-gold': 'bg-preset-red-gold',
+        'snow-indigo': 'bg-preset-snow-indigo',
+        'white-gold': 'bg-preset-white-gold',
+        'sunrise': 'bg-preset-sunrise'
+      };
+      return map[preset] || 'bg-preset-red-gold';
+    }
+
+    function buildCardHTML(card, isCompact = false) {
+      const isLightBg = !card.photoDataUrl && card.preset === 'white-gold';
+      const posClass = card.textPos === 'top' ? 'justify-start pt-8' :
+                       card.textPos === 'bottom' ? 'justify-end pb-28' : 'justify-center pb-10';
+      const sizeClass = card.textSize === 'sm' ? 'text-lg sm:text-xl' :
+                        card.textSize === 'lg' ? 'text-2xl sm:text-3xl' : 'text-xl sm:text-2xl';
+      const textShadow = card.photoDataUrl ? '0 2px 10px rgba(0,0,0,0.6)' : (isLightBg ? 'none' : '0 2px 6px rgba(0,0,0,0.25)');
+
+      const bgStyle = card.photoDataUrl
+        ? `background-image: url('${card.photoDataUrl}'); background-size: cover; background-position: center;`
+        : '';
+      const bgClass = card.photoDataUrl ? '' : getPresetClass(card.preset);
+
+      const senderText = card.senderName || 'Anonymous';
+      const countryText = card.country || '';
+
+      return `
+        <div class="relative w-full aspect-[2/3] rounded-2xl overflow-hidden postcard-shadow ${bgClass} select-none flex flex-col justify-between" style="${bgStyle}">
+          ${card.photoDataUrl ? '<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/20 pointer-events-none"></div>' : ''}
+          ${!card.photoDataUrl ? `<div class="absolute inset-3 border ${isLightBg ? 'border-amber-600/30' : 'border-white/25'} rounded-xl pointer-events-none"></div>` : ''}
+
+          <!-- Year Badge -->
+          <div class="relative z-10 p-4 flex justify-between items-start">
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-widest uppercase ${isLightBg ? 'bg-amber-100 text-amber-900' : 'bg-black/30 text-white backdrop-blur-sm'}">
+              2027
+            </span>
+          </div>
+
+          <!-- Greeting Text -->
+          <div class="relative z-10 flex-1 flex flex-col items-center px-5 text-center ${posClass}">
+            ${card.greetingText ? `
+              <div class="font-serif font-bold leading-snug tracking-wide ${sizeClass}" style="color: ${card.textColor}; text-shadow: ${textShadow};">
+                ${escapeHTML(card.greetingText)}
+              </div>
+            ` : ''}
+          </div>
+
+          <!-- Bottom Message & Sender Footer -->
+          <div class="relative z-10 p-4 ${isLightBg ? 'bg-white/90 text-ink border-t border-amber-200/60' : 'bg-black/45 backdrop-blur-md text-white'}">
+            ${card.message ? `<p class="text-[11px] sm:text-xs leading-relaxed ${isCompact ? 'line-clamp-2' : ''} mb-2 opacity-95">${escapeHTML(card.message)}</p>` : ''}
+            <div class="flex items-center justify-between text-[10px] sm:text-[11px] opacity-90">
+              <span class="font-bold tracking-wide">From ${escapeHTML(senderText)}</span>
+              <span>${countryText ? escapeHTML(countryText) : ''}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // =========================================
+    // Home Screen
+    // =========================================
+    function renderHomeSamples() {
+      const grid = document.getElementById('home-sample-grid');
+      grid.innerHTML = SAMPLE_CARDS.map((card, idx) => `
+        <div onclick="openSampleCard(${idx})" class="cursor-pointer group transition-transform hover:-translate-y-1">
+          ${buildCardHTML(card, true)}
+        </div>
+      `).join('');
+    }
+
+    function openSampleCard(idx) {
+      openCardView(SAMPLE_CARDS[idx], 'home');
+    }
+
+    // =========================================
+    // Create Screen Logic
+    // =========================================
+    function startCreate() {
+      navigate('create');
+      renderCreatePreview();
+    }
+
+    function renderGreetingChips() {
+      const container = document.getElementById('greeting-chips');
+      container.innerHTML = GREETING_TEMPLATES.map(g => {
+        const label = g.id === 'none' ? I18N[lang].greeting_none : g.text;
+        const active = draftCard.greetingText === g.text;
+        return `
+          <button type="button" onclick="selectGreeting('${g.id}')"
+            class="px-3 py-1.5 rounded-full text-xs font-medium border transition ${
+              active
+                ? 'bg-vermilion text-white border-vermilion shadow-sm'
+                : 'bg-white text-stone-700 border-stone-300 hover:border-vermilion'
+            }">
+            ${label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectPreset(preset) {
+      draftCard.preset = preset;
+      draftCard.photoDataUrl = null;
+      document.getElementById('clearPhotoBtn').classList.add('hidden');
+      if (preset === 'white-gold' && draftCard.textColor === '#FFFFFF') {
+        draftCard.textColor = '#C83E2B';
+      } else if (preset !== 'white-gold' && draftCard.textColor === '#222222') {
+        draftCard.textColor = '#FFFFFF';
+      }
+      updateDraftControlsUI();
+      renderCreatePreview();
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          // Resize & Compress via Canvas (Max width 800px, JPEG quality 0.75)
+          const MAX_W = 800;
+          let width = img.width;
+          let height = img.height;
+          if (width > MAX_W) {
+            height = Math.round((height * MAX_W) / width);
+            width = MAX_W;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+          draftCard.photoDataUrl = canvas.toDataURL('image/jpeg', 0.75);
+          draftCard.textColor = '#FFFFFF';
+          document.getElementById('clearPhotoBtn').classList.remove('hidden');
+          updateDraftControlsUI();
+          renderCreatePreview();
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function clearPhoto() {
+      draftCard.photoDataUrl = null;
+      document.getElementById('photoInput').value = '';
+      document.getElementById('clearPhotoBtn').classList.add('hidden');
+      renderCreatePreview();
+    }
+
+    function selectGreeting(id) {
+      const found = GREETING_TEMPLATES.find(g => g.id === id);
+      draftCard.greetingText = found ? found.text : '';
+      renderGreetingChips();
+      renderCreatePreview();
+    }
+
+    function setTextPos(pos) {
+      draftCard.textPos = pos;
+      updateDraftControlsUI();
+      renderCreatePreview();
+    }
+
+    function setTextColor(color) {
+      draftCard.textColor = color;
+      updateDraftControlsUI();
+      renderCreatePreview();
+    }
+
+    function setTextSize(size) {
+      draftCard.textSize = size;
+      updateDraftControlsUI();
+      renderCreatePreview();
+    }
+
+    function updateDraft() {
+      draftCard.senderName = document.getElementById('inputSender').value.trim();
+      draftCard.country = document.getElementById('inputCountry').value.trim();
+      const msg = document.getElementById('inputMessage').value;
+      draftCard.message = msg;
+      document.getElementById('msgCount').textContent = `${msg.length} / 140`;
+      renderCreatePreview();
+    }
+
+    function updateDraftControlsUI() {
+      // Presets
+      document.querySelectorAll('.preset-btn').forEach(btn => {
+        const active = !draftCard.photoDataUrl && btn.getAttribute('data-preset') === draftCard.preset;
+        btn.classList.toggle('border-vermilion', active);
+        btn.classList.toggle('border-transparent', !active);
+      });
+      // Position
+      document.querySelectorAll('.pos-btn').forEach(btn => {
+        const active = btn.getAttribute('data-pos') === draftCard.textPos;
+        btn.className = `pos-btn py-1.5 text-xs rounded-lg border font-medium transition ${
+          active ? 'bg-stone-900 text-white border-stone-900' : 'bg-white text-stone-700 border-stone-300'
+        }`;
+      });
+      // Size
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        const active = btn.getAttribute('data-size') === draftCard.textSize;
+        btn.className = `size-btn py-1.5 text-xs rounded-lg border font-medium transition ${
+          active ? 'bg-stone-900 text-white border-stone-900' : 'bg-white text-stone-700 border-stone-300'
+        }`;
+      });
+      // Color
+      document.querySelectorAll('.color-btn').forEach(btn => {
+        const active = btn.getAttribute('data-color') === draftCard.textColor;
+        btn.classList.toggle('ring-2', active);
+        btn.classList.toggle('ring-vermilion', active);
+      });
+    }
+
+    function renderCreatePreview() {
+      document.getElementById('create-preview-wrapper').innerHTML = buildCardHTML(draftCard, false);
+    }
+
+    function saveAndFinishCard() {
+      const today = new Date().toISOString().slice(0, 10);
+      const newCard = {
+        ...draftCard,
+        id: 'ny2027_' + Date.now(),
+        senderName: draftCard.senderName || 'Anonymous',
+        createdAt: today
+      };
+
+      const sentList = getList('sent');
+      sentList.unshift(newCard);
+      if (saveList('sent', sentList)) {
+        showToast(I18N[lang].toast_saved_sent);
+        openCardView(newCard, 'sheet');
+      }
+    }
+
+    // =========================================
+    // Card View / Receive Screen
+    // =========================================
+    function openCardView(card, fromView = 'home') {
+      currentViewingCard = card;
+      document.getElementById('view-card-container').innerHTML = buildCardHTML(card, false);
+      document.getElementById('photo-share-notice').classList.toggle('hidden', !card.photoDataUrl);
+      navigate('card');
+      previousView = fromView;
+    }
+
+    function saveCurrentToReceived() {
+      if (!currentViewingCard) return;
+      const list = getList('received');
+      const exists = list.some(c => c.id === currentViewingCard.id);
+      if (!exists) {
+        list.unshift({ ...currentViewingCard });
+        if (!saveList('received', list)) return;
+      }
+      showToast(I18N[lang].toast_saved_received);
+    }
+
+    function copyCurrentCardLink() {
+      if (!currentViewingCard) return;
+      // Strip heavy photo data from URL parameter
+      const sharePayload = {
+        id: currentViewingCard.id,
+        preset: currentViewingCard.preset,
+        greetingText: currentViewingCard.greetingText,
+        textPos: currentViewingCard.textPos,
+        textColor: currentViewingCard.textColor,
+        textSize: currentViewingCard.textSize,
+        senderName: currentViewingCard.senderName,
+        country: currentViewingCard.country,
+        message: currentViewingCard.message,
+        createdAt: currentViewingCard.createdAt
+      };
+      const base64 = btoa(unescape(encodeURIComponent(JSON.stringify(sharePayload))));
+      const baseUrl = window.location.href.split('?')[0];
+      const shareUrl = `${baseUrl}?card=${encodeURIComponent(base64)}`;
+
+      // Fallback copy method using execCommand
+      const tempInput = document.createElement('input');
+      tempInput.value = shareUrl;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(I18N[lang].toast_copied);
+      } catch (e) {
+        showToast('Copy failed', 'error');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function replyToCurrentCard() {
+      if (currentViewingCard) {
+        draftCard.greetingText = 'Happy New Year 2027';
+        draftCard.message = lang === 'ja'
+          ? `${currentViewingCard.senderName}さん、年賀状ありがとう！2027年もよろしくね。`
+          : `Thank you for the card, ${currentViewingCard.senderName}! Wishing you a great 2027.`;
+        document.getElementById('inputMessage').value = draftCard.message;
+        document.getElementById('msgCount').textContent = `${draftCard.message.length} / 140`;
+      }
+      startCreate();
+    }
+
+    // Export Card to PNG using HTML5 Canvas
+    function downloadCurrentCardPNG() {
+      if (!currentViewingCard) return;
+      const card = currentViewingCard;
+      const canvas = document.createElement('canvas');
+      const W = 800;
+      const H = 1200;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const drawForeground = () => {
+        const isLightBg = !card.photoDataUrl && card.preset === 'white-gold';
+
+        // Subtle inner border for presets
+        if (!card.photoDataUrl) {
+          ctx.strokeStyle = isLightBg ? 'rgba(197, 160, 89, 0.35)' : 'rgba(255, 255, 255, 0.25)';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(32, 32, W - 64, H - 64);
+        } else {
+          // Dark overlay gradient for photo readability
+          const ov = ctx.createLinearGradient(0, 0, 0, H);
+          ov.addColorStop(0, 'rgba(0,0,0,0.2)');
+          ov.addColorStop(0.55, 'rgba(0,0,0,0.1)');
+          ov.addColorStop(1, 'rgba(0,0,0,0.75)');
+          ctx.fillStyle = ov;
+          ctx.fillRect(0, 0, W, H);
+        }
+
+        // Year badge
+        ctx.fillStyle = isLightBg ? '#FEF3C7' : 'rgba(0,0,0,0.35)';
+        ctx.beginPath();
+        ctx.roundRect(56, 56, 110, 44, 22);
+        ctx.fill();
+        ctx.fillStyle = isLightBg ? '#78350F' : '#FFFFFF';
+        ctx.font = 'bold 22px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('2027', 111, 86);
+
+        // Greeting Text
+        if (card.greetingText) {
+          ctx.fillStyle = card.textColor || '#FFFFFF';
+          const fontSize = card.textSize === 'sm' ? 42 : card.textSize === 'lg' ? 66 : 54;
+          ctx.font = `bold ${fontSize}px "Noto Serif JP", serif`;
+          ctx.textAlign = 'center';
+          ctx.shadowColor = isLightBg ? 'transparent' : 'rgba(0,0,0,0.4)';
+          ctx.shadowBlur = 12;
+          const yPos = card.textPos === 'top' ? 280 : card.textPos === 'bottom' ? 760 : 520;
+          wrapText(ctx, card.greetingText, W / 2, yPos, W - 120, fontSize * 1.3);
+          ctx.shadowBlur = 0;
+        }
+
+        // Bottom footer panel
+        const footerH = 260;
+        ctx.fillStyle = isLightBg ? 'rgba(255,255,255,0.92)' : 'rgba(0,0,0,0.48)';
+        ctx.fillRect(0, H - footerH, W, footerH);
+
+        // Message
+        if (card.message) {
+          ctx.fillStyle = isLightBg ? '#222222' : '#FFFFFF';
+          ctx.font = '28px "Noto Sans JP", sans-serif';
+          ctx.textAlign = 'left';
+          wrapText(ctx, card.message, 56, H - footerH + 64, W - 112, 42);
+        }
+
+        // Sender & Country
+        ctx.fillStyle = isLightBg ? '#44403C' : 'rgba(255,255,255,0.9)';
+        ctx.font = 'bold 26px Inter, "Noto Sans JP", sans-serif';
+        ctx.textAlign = 'left';
+        ctx.fillText(`From ${card.senderName || 'Anonymous'}`, 56, H - 52);
+        ctx.textAlign = 'right';
+        ctx.font = '24px Inter, sans-serif';
+        ctx.fillText(card.country || '', W - 56, H - 52);
+
+        // Trigger download
+        const link = document.createElement('a');
+        link.download = `nenga2027_${(card.senderName || 'card').replace(/\s+/g, '_')}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+        showToast(I18N[lang].toast_downloaded);
+      };
+
+      if (card.photoDataUrl) {
+        const img = new Image();
+        img.onload = () => {
+          // Cover crop
+          const imgRatio = img.width / img.height;
+          const canvasRatio = W / H;
+          let drawW, drawH, offsetX = 0, offsetY = 0;
+          if (imgRatio > canvasRatio) {
+            drawH = H;
+            drawW = H * imgRatio;
+            offsetX = (W - drawW) / 2;
+          } else {
+            drawW = W;
+            drawH = W / imgRatio;
+            offsetY = (H - drawH) / 2;
+          }
+          ctx.drawImage(img, offsetX, offsetY, drawW, drawH);
+          drawForeground();
+        };
+        img.src = card.photoDataUrl;
+      } else {
+        // Preset gradients
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        if (card.preset === 'snow-indigo') {
+          g.addColorStop(0, '#1E2D45');
+          g.addColorStop(0.55, '#2C4161');
+          g.addColorStop(1, '#162235');
+        } else if (card.preset === 'white-gold') {
+          g.addColorStop(0, '#FFFFFF');
+          g.addColorStop(1, '#F7F4EC');
+        } else if (card.preset === 'sunrise') {
+          g.addColorStop(0, '#F6A07A');
+          g.addColorStop(0.45, '#E76F51');
+          g.addColorStop(1, '#F4D06F');
+        } else {
+          g.addColorStop(0, '#B33022');
+          g.addColorStop(0.6, '#8E1E14');
+          g.addColorStop(1, '#6B140C');
+        }
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, W, H);
+        drawForeground();
+      }
+    }
+
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = text.split('');
+      let line = '';
+      let currentY = y;
+      for (let i = 0; i < words.length; i++) {
+        const testLine = line + words[i];
+        const metrics = ctx.measureText(testLine);
+        if (metrics.width > maxWidth && i > 0) {
+          ctx.fillText(line, x, currentY);
+          line = words[i];
+          currentY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      ctx.fillText(line, x, currentY);
+    }
+
+    // =========================================
+    // Sheet (Collection) Screen
+    // =========================================
+    function switchSheetTab(tab) {
+      currentSheetTab = tab;
+      const recBtn = document.getElementById('tab-received');
+      const sentBtn = document.getElementById('tab-sent');
+
+      if (tab === 'received') {
+        recBtn.className = 'px-5 py-3 text-sm font-bold border-b-2 border-vermilion text-vermilion transition flex items-center gap-2';
+        sentBtn.className = 'px-5 py-3 text-sm font-bold border-b-2 border-transparent text-stone-500 hover:text-ink transition flex items-center gap-2';
+      } else {
+        sentBtn.className = 'px-5 py-3 text-sm font-bold border-b-2 border-vermilion text-vermilion transition flex items-center gap-2';
+        recBtn.className = 'px-5 py-3 text-sm font-bold border-b-2 border-transparent text-stone-500 hover:text-ink transition flex items-center gap-2';
+      }
+      renderSheet();
+    }
+
+    function renderSheet() {
+      const recList = getList('received');
+      const sentList = getList('sent');
+      document.getElementById('count-received').textContent = recList.length;
+      document.getElementById('count-sent').textContent = sentList.length;
+
+      const list = currentSheetTab === 'received' ? recList : sentList;
+      const grid = document.getElementById('sheet-grid');
+      const empty = document.getElementById('sheet-empty');
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = list.map(card => `
+        <div class="relative group space-y-2">
+          <div onclick='openCardById("${currentSheetTab}", "${card.id}")' class="cursor-pointer transition-transform hover:-translate-y-1">
+            ${buildCardHTML(card, true)}
+          </div>
+          <div class="flex items-center justify-between px-1">
+            <div class="text-xs text-stone-600 truncate">
+              <span class="font-bold text-ink">${escapeHTML(card.senderName)}</span>
+              ${card.country ? `<span class="text-stone-400"> • ${escapeHTML(card.country)}</span>` : ''}
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] text-stone-400">${card.createdAt || ''}</span>
+              <button onclick="askDeleteCard('${currentSheetTab}', '${card.id}')" class="p-1 text-stone-400 hover:text-red-600 transition" title="Delete">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openCardById(tab, id) {
+      const card = getList(tab).find(c => c.id === id);
+      if (card) openCardView(card, 'sheet');
+    }
+
+    function askDeleteCard(tab, id) {
+      pendingDelete = { tab, id };
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      pendingDelete = null;
+      document.getElementById('confirm-modal').classList.add('hidden');
+    }
+
+    function executeDelete() {
+      if (!pendingDelete) return;
+      const list = getList(pendingDelete.tab).filter(c => c.id !== pendingDelete.id);
+      saveList(pendingDelete.tab, list);
+      closeConfirmModal();
+      renderSheet();
+      showToast(I18N[lang].toast_deleted);
+    }
+  </script>
+</body>
+</html>
